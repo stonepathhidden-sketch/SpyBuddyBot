@@ -34,7 +34,7 @@ Telegram's documentation states that connecting a business bot does not require 
 
 ## Price
 
-5 days free after the first connection, then a subscription paid with Telegram Stars (from a week to lifetime). Current prices are on the [website](https://spybuddybot.com/en/?utm_source=github&utm_medium=readme) and in the bot.
+7 days free after the first connection, then a subscription paid with Telegram Stars (from a week to lifetime). Current prices are on the [website](https://spybuddybot.com/en/?utm_source=github&utm_medium=readme) and in the bot.
 
 ## Privacy
 
@@ -77,7 +77,7 @@ Message text and saved files are stored encrypted (AES-256-GCM). Copies are kept
 
 **Ограничения.** Только личные чаты, без групп, каналов и секретных чатов. Удалённое до подключения бот не покажет. Исчезающее медиа нужно сохранить ответом до открытия: сам бот его не получает, так устроен Telegram. Файлы больше 20 МБ боты скачать не могут. Spy Buddy — независимый сервис, не связан с Telegram.
 
-**Цена.** 5 дней бесплатно после первого подключения, дальше подписка за Telegram Stars. Актуальные цены на [сайте](https://spybuddybot.com/?utm_source=github&utm_medium=readme) и в боте.
+**Цена.** 7 дней бесплатно после первого подключения, дальше подписка за Telegram Stars. Актуальные цены на [сайте](https://spybuddybot.com/?utm_source=github&utm_medium=readme) и в боте.
 
 **Статьи**
 - [Как посмотреть удалённые сообщения в Телеграме](https://spybuddybot.com/udalennye-soobshcheniya-telegram/?utm_source=github&utm_medium=readme)
